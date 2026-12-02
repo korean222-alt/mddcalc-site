@@ -1,7 +1,7 @@
 {
   "provider": "twelvedata",
-  "generatedAt": "2026-12-01T11:35:54.469Z",
-  "generatedAtKST": "2026-12-01 20:35 KST",
+  "generatedAt": "2026-12-02T18:15:01.305Z",
+  "generatedAtKST": "2026-12-03 03:15 KST",
   "producedBy": "scripts/generate-us-data.js",
   "consumedBy": [
     "data/us/*.json",
@@ -9,20 +9,28 @@
   ],
   "symbols": 210,
   "calls": 210,
-  "ok": 209,
-  "failed": 1,
+  "ok": 207,
+  "failed": 3,
   "usable": 209,
   "sources": {
-    "twelvedata": 209
+    "twelvedata": 207
   },
   "usage": {
     "measured": true,
     "before": 1,
-    "after": 212,
-    "delta": 211,
+    "after": 211,
+    "delta": 210,
     "limit": 800
   },
   "failures": [
+    {
+      "symbol": "BAC",
+      "reason": "fromTwelveData: HTTP 200 — JSON 아님 / fromStooq: HTTP 403 / fromYahooUS: HTTP 429"
+    },
+    {
+      "symbol": "FIX",
+      "reason": "fromTwelveData: fetch failed / fromStooq: HTTP 403 / fromYahooUS: HTTP 429"
+    },
     {
       "symbol": "CFLT",
       "reason": "fromTwelveData: HTTP 404 404 **symbol** or **figi** parameter is missing or invalid. Please provide a valid symbol according to API documentation: https://twelvedata.com/docs#reference-data / fromStoo"
