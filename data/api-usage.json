@@ -1,7 +1,7 @@
 {
   "provider": "twelvedata",
-  "generatedAt": "2026-12-08T08:20:56.435Z",
-  "generatedAtKST": "2026-12-08 17:20 KST",
+  "generatedAt": "2026-12-09T07:28:25.421Z",
+  "generatedAtKST": "2026-12-09 16:28 KST",
   "producedBy": "scripts/generate-us-data.js",
   "consumedBy": [
     "data/us/*.json",
@@ -9,11 +9,11 @@
   ],
   "symbols": 210,
   "calls": 210,
-  "ok": 208,
-  "failed": 2,
+  "ok": 209,
+  "failed": 1,
   "usable": 209,
   "sources": {
-    "twelvedata": 208
+    "twelvedata": 209
   },
   "usage": {
     "measured": true,
@@ -23,10 +23,6 @@
     "limit": 800
   },
   "failures": [
-    {
-      "symbol": "CVX",
-      "reason": "fromTwelveData: The operation was aborted due to timeout / fromStooq: HTTP 403 / fromYahooUS: HTTP 429"
-    },
     {
       "symbol": "CFLT",
       "reason": "fromTwelveData: HTTP 404 404 **symbol** or **figi** parameter is missing or invalid. Please provide a valid symbol according to API documentation: https://twelvedata.com/docs#reference-data / fromStoo"
