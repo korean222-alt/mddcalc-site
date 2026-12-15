@@ -1,7 +1,7 @@
 {
   "provider": "twelvedata",
-  "generatedAt": "2026-12-12T12:27:11.802Z",
-  "generatedAtKST": "2026-12-12 21:27 KST",
+  "generatedAt": "2026-12-15T16:40:35.808Z",
+  "generatedAtKST": "2026-12-16 01:40 KST",
   "producedBy": "scripts/generate-us-data.js",
   "consumedBy": [
     "data/us/*.json",
